@@ -23,7 +23,7 @@ export default function Header() {
           </li>
           <li className='font-bold transition-colors hover:text-foreground'>
             <Link
-              href='https://drive.google.com/file/d/1cYIuAmPJ2MGFHG5hknNokv4AvUabFJ8-/view?usp=sharing'
+              href='https://drive.google.com/file/d/15rpcNvN4Gsi2dMbsTi9Y7FRTdW97y_S8/view?usp=sharing'
               target='_blank'
               rel='noopener noreferrer'
             >

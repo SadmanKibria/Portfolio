@@ -7,8 +7,8 @@ export default function Intro() {
       <div className='mt-2 flex-1 md:mt-0'>
         <h1 className='title no-underline'>👋🏽Hey, I&#39;m Sadman.</h1>
         <p className='mt-3 font-light text-muted-foreground'>
-          I&#39;m a software engineer and full-stack developer living in London.
-          This is my portfolio website.
+          I&#39;m a Software Engineer and Full-Stack Developer living in London.
+          This is my portfolio.
         </p>
       </div>
       <div className='relative'>
