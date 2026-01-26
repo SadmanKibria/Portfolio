@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!maintenance|_next|favicon.ico|robots.txt|sitemap.xml).*)",
+      "destination": "/maintenance"
+    }
+  ]
+}
